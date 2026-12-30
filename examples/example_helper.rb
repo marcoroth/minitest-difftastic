@@ -2,8 +2,8 @@
 
 $LOAD_PATH.unshift File.expand_path("../lib", __dir__)
 
-require "minitest/difftastic"
 require "minitest/autorun"
+require "minitest/difftastic_plugin"
 
 require "date"
 require "pathname"

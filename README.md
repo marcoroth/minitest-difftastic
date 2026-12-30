@@ -6,10 +6,10 @@ Also works for Rails tests using `ActiveSupport::TestCase`.
 
 ## Try it yourself
 
-Clone this repo, run `bundle install` and then `rake examples` in your terminal.
+Clone this repo, run `bundle install` and then `bundle exec rake examples` in your terminal.
 
-```ruby
-rake examples
+```shell
+bundle exec rake examples
 ```
 
 You will get a few failing assertions printed to your terminal.
