@@ -1,0 +1,34 @@
+---
+source: Minitest::TestDifftasticConfig#test_max_items
+expression: String
+---
+
+Expected                         Actual
+ 1 {                             1 {
+ 2   long_key_name_a: "value",   2   long_key_name_a: "value",
+ 3   long_key_name_b: "value",   3   long_key_name_b: "other",
+ 4   long_key_name_c: "value",   4   long_key_name_c: "value",
+ 5   long_key_name_d: "value",   5   long_key_name_d: "value",
+ 6   long_key_name_e: "value",   6   long_key_name_e: "value",
+ 7   long_key_name_f: "value",   7   long_key_name_f: "value",
+ 8   long_key_name_g: "value",   8   long_key_name_g: "value",
+ 9   long_key_name_h: "value",   9   long_key_name_h: "value",
+10   long_key_name_i: "value",  10   long_key_name_i: "value",
+11   long_key_name_j: "value",  11   long_key_name_j: "value",
+12   long_key_name_k: "value",  12   long_key_name_k: "value",
+13   long_key_name_l: "value",  13   long_key_name_l: "value",
+14   long_key_name_m: "value",  14   long_key_name_m: "value",
+15   long_key_name_n: "value",  15   long_key_name_n: "value",
+16   long_key_name_o: "value",  16   long_key_name_o: "value",
+17   long_key_name_p: "value",  17   long_key_name_p: "value",
+18   long_key_name_q: "value",  18   long_key_name_q: "value",
+19   long_key_name_r: "value",  19   long_key_name_r: "value",
+20   long_key_name_s: "value",  20   long_key_name_s: "value",
+21   long_key_name_t: "value",  21   long_key_name_t: "value",
+22   long_key_name_u: "value",  22   long_key_name_u: "value",
+23   long_key_name_v: "value",  23   long_key_name_v: "value",
+24   long_key_name_w: "value",  24   long_key_name_w: "value",
+25   long_key_name_x: "value",  25   long_key_name_x: "value",
+26   long_key_name_y: "value",  26   long_key_name_y: "value",
+27   long_key_name_z: "value",  27   long_key_name_z: "value",
+28 }                            28 }
