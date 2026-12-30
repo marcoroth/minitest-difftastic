@@ -2,7 +2,6 @@
 
 require "bundler/gem_tasks"
 require "rake/testtask"
-require "readline"
 
 Rake::TestTask.new(:test) do |t|
   t.libs << "test"
@@ -23,7 +22,9 @@ RuboCop::RakeTask.new
 task default: %i[test rubocop]
 
 def ask(prompt = "")
-  Readline.readline("=== #{prompt}? (y/N) ", true).squeeze(" ").strip == "y"
+  print "=== #{prompt}? (y/N) "
+
+  $stdin.gets.to_s.strip == "y"
 end
 
 namespace "snapshots" do

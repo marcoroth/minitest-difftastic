@@ -11,6 +11,8 @@ jobs:
         ruby:
           - '3.3'
           - '3.4'
+          - '4.0'
+          - '4.1'
 
     steps:
       - uses: actions/checkout@v3
