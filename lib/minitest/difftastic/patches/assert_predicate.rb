@@ -4,7 +4,9 @@ module Difftastic
   module Patches
     module AssertPredicate
       def assert_predicate(object, predicate, msg = nil)
-        msg ||= message(nil, "") {
+        return super if msg
+
+        assert object.__send__(predicate), message(nil, "") {
           pretty = Difftastic.pretty(object)
 
           expected = <<~RUBY
@@ -19,20 +21,10 @@ module Difftastic
             # => false
           RUBY
 
-          differ = ::Difftastic::Differ.new(
-            color: :always,
-            tab_width: 2,
-            width: ::Minitest::Difftastic::Config.width,
-            syntax_highlight: :on,
-            left_label: "Expected",
-            right_label: "Actual",
-            context: expected.lines.count
-          )
+          differ = ::Minitest::Difftastic::Differ.new(syntax_highlight: :on, context: expected.lines.count)
 
           "\n#{differ.diff_ruby(expected, actual)}"
         }
-
-        super
       rescue StandardError
         super
       end
