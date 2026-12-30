@@ -1,0 +1,7 @@
+---
+source: Minitest::TestDifftasticExamples#test_assert_equal_string
+expression: String
+---
+
+[91;1mExpected                     [92;1mActual[0m
+[91;1m1 [0m[91m"Hello [0m[91;1;4mWorld[0m[91m"[0m              [92;1m1 [0m[92m"Hello [0m[92;1;4mDifftastic[0m[92m"[0m

@@ -6,3 +6,5 @@
 /pkg/
 /spec/reports/
 /tmp/
+*.snap.new
+/test/snapshots/.insta-*

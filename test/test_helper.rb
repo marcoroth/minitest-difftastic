@@ -6,6 +6,7 @@ require "minitest/difftastic"
 require "minitest/autorun"
 require "minitest/difftastic_plugin"
 require "minitest/mock"
+require "insta/minitest"
 
 module DifftasticTestHelper
   def setup
