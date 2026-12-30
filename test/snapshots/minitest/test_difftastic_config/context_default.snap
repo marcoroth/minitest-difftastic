@@ -1,0 +1,11 @@
+---
+source: Minitest::TestDifftasticConfig#test_context
+expression: String
+---
+
+Expected                     Actual
+ 7   long_key_name_f: "value",   7   long_key_name_f: "value",
+ 8   long_key_name_g: "value",   8   long_key_name_g: "value",
+ 9   long_key_name_h: "value",   9   long_key_name_h: "value",
+10   long_key_name_i: "value",  10   long_key_name_i: "other",
+11 }                            11 }

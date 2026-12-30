@@ -1,0 +1,8 @@
+---
+source: Minitest::TestDifftasticExamples#test_assert_equal_with_array_more_than_ten_items
+expression: String
+---
+
+[91;1mExpected                                 [92;1mActual[0m
+[2m1 [0m[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11  [92;1m1 [0m[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+[2m[2m. [0m[0m, 12]                                  [92;1m[2m. [0m[0m, 12[92m,[0m [92m13,[0m [92m14,[0m [92m15[0m]

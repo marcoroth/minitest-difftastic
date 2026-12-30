@@ -7,5 +7,3 @@ require "minitest/difftastic_plugin"
 
 require "date"
 require "pathname"
-
-require_relative "snapshot_helper" if ENV["VERIFY_SNAPSHOTS"]

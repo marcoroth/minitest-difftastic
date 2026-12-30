@@ -25,9 +25,6 @@ jobs:
       - name: Run the default task
         run: bundle exec rake
 
-      - name: Verify Snapshots
-        run: bundle exec rake snapshots:verify
-
   push:
     name: Push gem with trusted publishing
     if: github.repository_owner == 'marcoroth'

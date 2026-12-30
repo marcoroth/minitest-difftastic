@@ -12,18 +12,15 @@ module Minitest
     end
 
     def test_assert_nil_only_shows_the_diff
-      assert_match(/\A\nExpected +Actual\n1 nil +1 "String"\z/, failure_message { assert_nil "String" })
+      assert_snapshot(failure_message { assert_nil "String" })
     end
 
     def test_assert_operator_only_shows_the_diff
-      assert_match(/\A\nExpected +to be >\n1 1 +1 2\z/, failure_message { assert_operator 1, :>, 2 })
+      assert_snapshot(failure_message { assert_operator 1, :>, 2 })
     end
 
     def test_assert_predicate_only_shows_the_diff
-      message = failure_message { assert_predicate [1], :empty? }
-
-      assert_includes message, "# => true"
-      assert message.end_with?("# => false")
+      assert_snapshot(failure_message { assert_predicate [1], :empty? })
     end
 
     def test_assert_operator_with_a_predicate_shows_the_predicate_diff

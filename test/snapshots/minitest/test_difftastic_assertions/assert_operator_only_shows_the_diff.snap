@@ -1,0 +1,7 @@
+---
+source: Minitest::TestDifftasticAssertions#test_assert_operator_only_shows_the_diff
+expression: String
+---
+
+Expected                     to be >
+1 1                          1 2

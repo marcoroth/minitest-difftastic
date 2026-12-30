@@ -1,0 +1,7 @@
+---
+source: Minitest::TestDifftasticConfig#test_color_never_keeps_the_labels
+expression: String
+---
+
+Expected                     Actual
+1 1                          1 2

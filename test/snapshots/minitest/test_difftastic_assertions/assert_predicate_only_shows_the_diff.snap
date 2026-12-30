@@ -1,0 +1,9 @@
+---
+source: Minitest::TestDifftasticAssertions#test_assert_predicate_only_shows_the_diff
+expression: String
+---
+
+Expected                     Actual
+1 [1].empty?                 1 [1].empty?
+2                            2 
+3 # => true                  3 # => false

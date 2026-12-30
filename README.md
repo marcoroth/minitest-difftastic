@@ -99,6 +99,8 @@ If the objects only differ beyond `max_items` or `max_depth`, the limits are rai
 
 After checking out the repo, run `bin/setup` to install dependencies. Then, run `rake test` to run the tests. You can also run `bin/console` for an interactive prompt that will allow you to experiment.
 
+The diffs in the tests and the output of the examples in the `examples/` folder are checked against the snapshots in `test/snapshots/` using [`insta`](https://github.com/marcoroth/insta). If the output changes, run `bundle exec insta review` after running the tests to review and accept the new snapshots.
+
 To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
 
 ## Contributing

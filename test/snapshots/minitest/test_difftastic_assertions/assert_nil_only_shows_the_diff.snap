@@ -1,0 +1,7 @@
+---
+source: Minitest::TestDifftasticAssertions#test_assert_nil_only_shows_the_diff
+expression: String
+---
+
+Expected                     Actual
+1 nil                        1 "String"

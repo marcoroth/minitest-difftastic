@@ -1,0 +1,18 @@
+---
+source: Minitest::TestDifftasticConfig#test_max_depth
+expression: String
+---
+
+Expected                         Actual
+ 1 {                             1 {
+ 2   id: 1,                      2   id: 2,
+ 3   a: {                        3   a: {
+ 4     b: {                      4     b: {
+ 5       c: {                    5       c: {
+ 6         d: {                  6         d: {
+ 7           e: { f: "deep" },   7           e: { f: "deep" },
+ 8         },                    8         },
+ 9       },                      9       },
+10     },                       10     },
+11   },                         11   },
+12 }                            12 }

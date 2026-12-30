@@ -44,7 +44,7 @@ module Minitest
     def test_color_never_keeps_the_labels
       config.color = :never
 
-      assert_match(/\A\nExpected +Actual\n1 1 +1 2\z/, failure_message { assert_equal 1, 2 })
+      assert_snapshot(failure_message { assert_equal 1, 2 })
     end
 
     def test_color_auto
@@ -67,11 +67,11 @@ module Minitest
 
       config.color = :never
 
-      refute_includes(failure_message { assert_equal expected, actual }, "long_key_name_a:")
+      assert_snapshot(failure_message { assert_equal expected, actual }, name: "context_default")
 
       config.context = 100
 
-      assert_includes(failure_message { assert_equal expected, actual }, "long_key_name_a:")
+      assert_snapshot(failure_message { assert_equal expected, actual }, name: "context_100")
     end
 
     def test_max_items
@@ -81,11 +81,11 @@ module Minitest
       config.color = :never
       config.context = 100
 
-      refute_includes(failure_message { assert_equal expected, actual }, "long_key_name_z:")
+      assert_snapshot(failure_message { assert_equal expected, actual }, name: "max_items_default")
 
       config.max_items = 100
 
-      assert_includes(failure_message { assert_equal expected, actual }, "long_key_name_z:")
+      assert_snapshot(failure_message { assert_equal expected, actual }, name: "max_items_100")
     end
 
     def test_max_depth
@@ -95,11 +95,11 @@ module Minitest
       config.color = :never
       config.context = 100
 
-      refute_includes(failure_message { assert_equal expected, actual }, "deep")
+      assert_snapshot(failure_message { assert_equal expected, actual }, name: "max_depth_default")
 
       config.max_depth = 20
 
-      assert_includes(failure_message { assert_equal expected, actual }, "deep")
+      assert_snapshot(failure_message { assert_equal expected, actual }, name: "max_depth_20")
     end
 
     private
