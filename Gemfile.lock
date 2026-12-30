@@ -8,6 +8,8 @@ GEM
   remote: https://rubygems.org/
   specs:
     ast (2.4.2)
+    difftastic (0.9.0)
+      pretty_please
     difftastic (0.9.0-arm64-darwin)
       pretty_please
     difftastic (0.9.0-x86_64-linux)
@@ -16,7 +18,7 @@ GEM
       prism
     json (2.9.1)
     language_server-protocol (3.17.0.3)
-    minitest (5.25.4)
+    minitest (5.27.0)
     parallel (1.26.3)
     parser (3.3.7.0)
       ast (~> 2.4.1)
@@ -41,12 +43,13 @@ GEM
     rubocop-ast (1.37.0)
       parser (>= 3.3.1.0)
     ruby-progressbar (1.13.0)
+    tsort (0.2.0)
     unicode-display_width (3.1.4)
       unicode-emoji (~> 4.0, >= 4.0.4)
-    unicode-emoji (4.0.4)
+    unicode-emoji (4.3.0)
 
 PLATFORMS
-  arm64-darwin-24
+  arm64-darwin
   x86_64-linux
 
 DEPENDENCIES
@@ -54,6 +57,7 @@ DEPENDENCIES
   minitest-difftastic!
   rake (~> 13.0)
   rubocop (~> 1.71)
+  tsort
 
 BUNDLED WITH
-   2.4.12
+  4.1.4
