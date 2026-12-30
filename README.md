@@ -71,6 +71,30 @@ Minitest.load_plugins # To load all plugins, like Minitest 5 did
 
 The plugin will be automatically detected and picked up by Minitest if you have it added to the Gemfile of your application.
 
+### Configuration
+
+You can configure the output in your `test/test_helper.rb`:
+
+```ruby
+require "minitest/difftastic"
+
+Minitest::Difftastic.configure do |config|
+  config.color = :auto
+  config.context = 10
+  config.width = 120
+end
+```
+
+| Option | Default | Description |
+|---|---|---|
+| `color` | On, unless `NO_COLOR` is set | `:always`, `:never` or `:auto`. With `:auto`, colors are only used if the output is a terminal and `NO_COLOR` isn't set. |
+| `context` | `3` | The number of unchanged lines to show around a change. |
+| `max_items` | `10` | The number of items to show per array, hash or object. |
+| `max_depth` | `5` | The number of nested levels to show. |
+| `width` | Width of the terminal | The number of columns to use for the output. |
+
+If the objects only differ beyond `max_items` or `max_depth`, the limits are raised until the difference is visible. To always show the full objects, set `context`, `max_items` and `max_depth` to high numbers.
+
 ## Development
 
 After checking out the repo, run `bin/setup` to install dependencies. Then, run `rake test` to run the tests. You can also run `bin/console` for an interactive prompt that will allow you to experiment.

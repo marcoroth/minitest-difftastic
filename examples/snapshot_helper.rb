@@ -15,6 +15,7 @@ end
 Minitest::Difftastic.configure do |config|
   # we set this to match the terminal width of the GitHub Action Runner
   config.width = 80
+  config.color = :always
 end
 
 module DifftasticSnapshotHelper

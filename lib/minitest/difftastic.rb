@@ -4,6 +4,7 @@ require "difftastic"
 
 require "minitest/difftastic/version"
 require "minitest/difftastic/config"
+require "minitest/difftastic/differ"
 
 module Minitest::Difftastic
   def self.configure
@@ -11,24 +12,10 @@ module Minitest::Difftastic
   end
 
   def self.default_differ
-    ::Difftastic::Differ.new(
-      color: :always,
-      tab_width: 2,
-      width: ::Minitest::Difftastic::Config.width,
-      syntax_highlight: :off,
-      left_label: "Expected",
-      right_label: "Actual"
-    )
+    Differ.new
   end
 
   def self.string_differ
-    ::Difftastic::Differ.new(
-      color: :always,
-      tab_width: 2,
-      width: ::Minitest::Difftastic::Config.width,
-      syntax_highlight: :off,
-      left_label: "Expected (String)",
-      right_label: "Actual (String)"
-    )
+    Differ.new(left_label: "Expected (String)", right_label: "Actual (String)")
   end
 end
