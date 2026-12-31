@@ -1,0 +1,15 @@
+---
+source: Minitest::TestDifftasticAssertions#test_assert_equal_with_no_changes_in_the_compared_values
+expression: String
+---
+
+Expected                     Actual
+ 4       c: {                             4       c: {
+ 5         d: {                           5         d: {
+ 6           e: {                         6           e: {
+ 7             f: ["No changes.", "Shar   7             f: ["No changes.", "Shar
+ . ed value", "Another shared value", 1   . ed value", "Another shared value", 2
+ . ],                                     . ],
+ 8           },                           8           },
+ 9         },                             9         },
+10       },                              10       },

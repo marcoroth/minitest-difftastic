@@ -29,6 +29,13 @@ module Minitest
       assert_equal(expected, failure_message { assert_operator [1], :empty? })
     end
 
+    def test_assert_equal_with_no_changes_in_the_compared_values
+      expected = { a: { b: { c: { d: { e: { f: ["No changes.", "Shared value", "Another shared value", 1] } } } } } }
+      actual = { a: { b: { c: { d: { e: { f: ["No changes.", "Shared value", "Another shared value", 2] } } } } } }
+
+      assert_snapshot(failure_message { assert_equal expected, actual })
+    end
+
     def test_custom_messages_are_kept
       assert_equal("Custom.\nExpected 1 to be nil.", failure_message { assert_nil 1, "Custom" })
       assert_equal("Custom.\nExpected 1 to be > 2.", failure_message { assert_operator 1, :>, 2, "Custom" })
